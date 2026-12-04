@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="餐厅账单对话：关于两千美元账单如何分摊的英语情景对话、词汇与口语练习。">
+<title>餐厅账单对话</title>
+<style>
+:root{--ink:#172334;--muted:#5d6878;--line:#dbe3ec;--blue:#155eef;--pale:#f3f7fc;--green:#137547;--gold:#fff7e6}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f9;color:var(--ink);font:16px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main{max-width:900px;margin:auto;padding:16px}
+header{background:linear-gradient(135deg,#12365b,#175cd3);color:white;padding:27px 23px;border-radius:18px;margin:4px 0 18px}
+.kicker{font-size:13px;letter-spacing:.09em;font-weight:800;opacity:.9}
+h1{font-size:clamp(27px,5vw,38px);line-height:1.18;margin:9px 0}
+header p{margin:9px 0 0;color:#e6efff}
+.notice{background:var(--gold);border:1px solid #f2d28a;border-radius:12px;padding:13px 15px;margin:14px 0 22px}
+h2{font-size:23px;line-height:1.25;margin:28px 0 12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px;margin:14px 0;box-shadow:0 2px 8px #17233408}
+.role{font-size:13px;font-weight:900;letter-spacing:.07em;margin-bottom:9px;color:var(--blue)}
+.role.staff{color:var(--green)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+button{font:inherit;cursor:pointer}
+.btn{border:0;border-radius:999px;padding:9px 13px;font-size:14px;font-weight:750;display:inline-flex;align-items:center;gap:6px}
+.primary{background:var(--blue);color:white}
+.secondary{background:#eaf1ff;color:#174ea6;border:1px solid #c7d7fe}
+.audio-word{background:#eaf7ef;color:#12633a;border:1px solid #b7e1c5;border-radius:999px;padding:4px 9px;font-size:12px;white-space:nowrap}
+.translation{margin:12px 0 2px}
+.chinese{color:var(--muted);margin:3px 0 12px}
+.hidden-english{display:none;border-left:4px solid var(--blue);background:var(--pale);padding:12px 13px;border-radius:8px;margin:12px 0}
+.hidden-english.show{display:block}
+.sentence{font-size:22px;font-weight:800;line-height:1.4;margin:0}
+.small-label{font-size:13px;color:#344054;font-weight:850;text-transform:uppercase;letter-spacing:.045em;margin-bottom:7px}
+h3{font-size:17px;margin:18px 0 8px}
+table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:14px}
+th,td{text-align:left;border:1px solid var(--line);padding:8px;vertical-align:middle}
+th{background:var(--pale)}
+td:first-child{min-width:120px}
+.vocab-en{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:650}
+.explain{background:#f7f9fc;border-radius:10px;padding:11px 13px;margin-top:9px}
+.explain p{margin:5px 0}
+.practice .card{box-shadow:none}
+.status{font-size:13px;color:var(--muted);margin-top:7px}
+footer{font-size:13px;color:var(--muted);padding:22px 2px}
+@media(max-width:560px){main{padding:10px}.card{padding:13px}.sentence{font-size:19px}table{font-size:12px}th,td{padding:6px}td:first-child{min-width:0}.audio-word{font-size:11px;padding:4px 6px}}
+
+/* Audience-specific layout */
+body.role-zh .chinese, body.role-zh .translation {display:block}
+body.role-zh .translation{display:none!important} body.role-zh table td:nth-child(2){display:none} body.role-zh table td:nth-child(3),body.role-zh table th:nth-child(3){display:table-cell} body.role-zh .explain p:nth-child(2){display:none} body.role-zh .explain p:nth-child(1){display:block} body.role-zh .role{letter-spacing:.02em}
+
+body.role-zh .target-meaning{display:table-cell} body.role-zh table th:nth-child(4){display:table-cell}
+body.role-zh table td:nth-child(2),body.role-zh table th:nth-child(2){display:none} body.role-zh table td:nth-child(2),body.role-zh table th:nth-child(2),body.role-zh table td:nth-child(4),body.role-zh table th:nth-child(4){display:none}
+
+#phraseTable th:nth-child(2),#phraseTable td:nth-child(2),#phraseTable th:nth-child(3),#phraseTable td:nth-child(3){display:table-cell!important}
+
+.target-meaning-line{display:block!important}.unused-meaning{display:none!important}.hidden-meaning{display:none;margin:10px 0;padding:12px 14px;border-radius:12px;background:#eaf7ef;border:1px solid #b7e1c5;color:#174b31}.hidden-meaning.show{display:block}.full-roleplay-meaning{display:none!important;margin:10px 0}.full-roleplay-meaning.show{display:block!important}.meaning-toggle{background:#eaf7ef;color:#17633a;border:1px solid #b7e1c5}
+
+.back-wrap{max-width:1100px;margin:18px auto 0;padding:0 18px}.back-link{display:inline-flex;align-items:center;gap:9px;padding:11px 17px;border:1px solid #cbd8ee;border-radius:999px;background:#fff;color:#155eef;font-weight:800;text-decoration:none;box-shadow:0 3px 10px #1723340a;transition:background .2s,transform .2s}.back-link:hover{background:#edf4ff;transform:translateY(-1px)}.back-link:focus-visible{outline:3px solid #9bbcff;outline-offset:3px}@media(max-width:600px){.back-wrap{margin-top:12px;padding:0 14px}.back-link{font-size:14px;padding:10px 14px}}
+
+/* Harmonious study highlights */
+:root{--accent-coral:#f08a5d;--accent-teal:#168b8b;--soft-blue:#edf4ff;--soft-mint:#eaf8f1;--soft-peach:#fff2e9}
+body{background:linear-gradient(180deg,#f4f7fc 0%,#fbfcff 44%,#f5f8fc 100%)}
+header{box-shadow:0 12px 28px rgba(21,94,239,.13);border:1px solid rgba(255,255,255,.3)}
+.notice{background:linear-gradient(135deg,#fff8e8,#fff3dc);border:1px solid #f6d28b;box-shadow:0 4px 12px rgba(190,135,28,.06)}
+h2{border-left:5px solid var(--accent-teal);padding:8px 0 8px 13px;background:linear-gradient(90deg,#e9f8f5 0%,rgba(233,248,245,0) 92%);border-radius:0 10px 10px 0}
+.card{border:1px solid #dce7f6;box-shadow:0 5px 16px rgba(23,35,52,.045);transition:box-shadow .2s,border-color .2s}
+.card:hover{border-color:#b9cff9;box-shadow:0 8px 20px rgba(21,94,239,.08)}
+.role{display:inline-block;padding:4px 10px;border-radius:7px;background:#eaf1ff;color:#155eef}
+.role.staff{background:#e8f7ef;color:#137547}
+.small-label{display:inline-block;background:#fff0e6;color:#a94c22;border-radius:7px;padding:4px 9px;margin:2px 0 9px;letter-spacing:.02em}
+.target-meaning-line{background:#f0faf5;border-left:4px solid #54b78b;border-radius:8px;padding:10px 12px}
+h3{color:#2453a6}
+th{background:#eaf2ff;color:#214b91}
+tr:nth-child(even) td{background:#fbfdff}
+.explain{background:linear-gradient(135deg,#f0f8ff,#f0faf5);border:1px solid #e1eee9}
+.hidden-english.show{background:#edf4ff;border-left-color:#f08a5d}
+.btn.primary{background:linear-gradient(135deg,#155eef,#397cf6);box-shadow:0 3px 8px rgba(21,94,239,.15)}
+.btn.secondary{background:#edf3ff;border-color:#c9d9ff}
+.audio-word{background:#eaf8f1;border-color:#b8e4cd;color:#137547}
+.back-link{background:#fff5ed;border-color:#f7d2bd;color:#a94c22}
+@media(max-width:560px){h2{font-size:21px}.target-meaning-line{padding:9px 10px}}
+
+
+/* Personal sentence recording controls */
+.btn.delete-record-btn{background:#fff0f0;color:#111111;border:1px solid #f3c7c4}
+.btn.delete-record-btn:disabled{opacity:.4;cursor:not-allowed}
+.record-status{line-height:1.45}
+
+.record-status{font-size:12px;color:var(--muted);margin:0 0 8px 2px;min-height:18px}
+.btn.record-btn{background:#fff0e6;color:#a94c22;border:1px solid #f7d2bd}
+.btn.download-record-btn{background:#eef4ff;color:#174ea6;border:1px solid #c7d7fe}
+.btn.download-record-btn:disabled{opacity:.45;cursor:not-allowed}
+button.btn.play-record-btn{background:#fff !important;color:#08783f !important;border:1.5px solid #a8d9bd !important;border-radius:999px !important;padding:10px 18px !important;font-weight:700 !important;opacity:1 !important;box-shadow:none !important}
+button.btn.play-record-btn:disabled{background:#fff !important;color:#08783f !important;border:1.5px solid #a8d9bd !important;opacity:1 !important;cursor:pointer !important}
+
+</style>
+</head>
+<body class="role-zh">
+ <div class="back-wrap"><a class="back-link" href="./" aria-label="← 返回课程目录">← 返回课程目录</a></div>
+<main>
+<header><div class="kicker">英语练习 · 情景对话</div><h1>餐厅账单对话</h1><div><strong>Restaurant Bill Conversation</strong></div><p>通过餐厅账单分摊的真实情景，学习自然实用的美式英语表达。</p></header>
+<div class="notice"><strong>学习方法：</strong>英文句子默认隐藏。点击“显示英文句子”查看内容，或点击扬声器按钮聆听美式英语发音。每个词汇旁边都有单独的发音按钮。<br><strong>语音说明：</strong>本页面调用浏览器或设备自带的美式英语语音，具体音色可能因设备而异。</div>
+<h2>第一部分：情景对话与逐句听力练习</h2>
+<div id="dialogues"></div>
+
+<h2>第二部分：建议熟记的实用表达</h2>
+<table id="phraseTable"></table>
+
+<h2>第三部分：口语反应练习——完整情景对话</h2>
+<p><strong>练习方法：</strong>先听每一句，并在显示英文前尝试大声复述。然后按照对话顺序练习整段内容，可以轮流扮演男士、Sophia、服务员和 Sophia 的朋友。</p>
+<div class="notice">
+<strong>情景说明：</strong>
+Sophia 与一位男士共进晚餐。结账时，男士提出平摊两千美元的账单，随后服务员和 Sophia 的朋友也参与了这段对话。
+</div>
+<div id="fullRoleplay"></div>
+
+<footer><strong>餐厅账单对话</strong><br>学习建议：每句话先听两到三遍，再大声跟读，最后试着不看英文自己说出来。</footer>
+</main>
+<script>
+const lessons = [{"role":"MAN","staff":false,"en":"$2,000, let’s split it 50/50.","vi":"两千美元，我们一人一半，五五分账吧。","zh":"两千美元，我们一人一半，五五分账吧。","vocab":[["$2,000","两千美元","两千美元"],["let’s split it","我们平分","我们平分"],["50/50","各一半；五五分","各一半；五五分"]],"phrase":"Let’s split it 50/50. — 我们一人一半，五五分账吧。","grammar":"“Let’s + 动词原形” 用来提出建议；“split it 50/50” 表示双方各承担一半。","grammarZh":"“Let’s + 动词原形” 用来提出建议；“split it 50/50” 表示双方各承担一半。"},{"role":"SOPHIA","staff":false,"en":"Excuse me? You invited me, I don’t split.","vi":"什么？是你邀请我的，我可不分摊费用。","zh":"什么？是你邀请我的，我可不分摊费用。","vocab":[["Excuse me?","什么？；你说什么？","什么？；你说什么？"],["You invited me","是你邀请我的","是你邀请我的"],["I don’t split","我不分摊费用","我不分摊费用"]],"phrase":"You invited me. — 是你邀请我的。","grammar":"“You invited me” 使用一般过去时 invited，表示邀请这件事已经发生。","grammarZh":"“You invited me” 使用一般过去时 invited，表示邀请这件事已经发生。"},{"role":"MAN","staff":false,"en":"You ordered the champagne.","vi":"可是香槟是你点的啊。","zh":"可是香槟是你点的啊。","vocab":[["ordered","点了；订了","点了；订了"],["champagne","香槟","香槟"],["You ordered…","是你点的……","是你点的……"]],"phrase":"You ordered the champagne. — 香槟是你点的。","grammar":"“ordered” 是 order 的过去式；在餐厅里，order 可以表示点餐或点饮料。","grammarZh":"“ordered” 是 order 的过去式；在餐厅里，order 可以表示点餐或点饮料。"},{"role":"SOPHIA","staff":false,"en":"Unbelievable.","vi":"真是难以置信。","zh":"真是难以置信。","vocab":[["Unbelievable","难以置信；真不敢相信","难以置信；真不敢相信"]],"phrase":"Unbelievable. — 真是难以置信。","grammar":"“Unbelievable” 常用来表达惊讶、难以接受或不满。","grammarZh":"“Unbelievable” 常用来表达惊讶、难以接受或不满。"},{"role":"WAITER","staff":true,"en":"Sir, is everything all right?","vi":"先生，一切都还好吗？","zh":"先生，一切都还好吗？","vocab":[["Sir","先生","先生"],["everything","一切；所有事情","一切；所有事情"],["all right","还好；没问题","还好；没问题"]],"phrase":"Is everything all right? — 一切都还好吗？","grammar":"“Is everything all right?” 是服务人员礼貌询问顾客是否一切正常的常见说法。","grammarZh":"“Is everything all right?” 是服务人员礼貌询问顾客是否一切正常的常见说法。"},{"role":"MAN","staff":false,"en":"Yes, you can all go home now.","vi":"嗯，你们现在可以回家了。","zh":"嗯，你们现在可以回家了。","vocab":[["you can","你们可以","你们可以"],["all","所有人；大家","所有人；大家"],["go home","回家","回家"],["now","现在","现在"]],"phrase":"You can all go home now. — 你们现在可以回家了。","grammar":"“can + 动词原形” 表示许可或能够做某事；“you all” 在这里指在场的所有人。","grammarZh":"“can + 动词原形” 表示许可或能够做某事；“you all” 在这里指在场的所有人。"},{"role":"SOPHIA","staff":false,"en":"He wanted me to split $2,000, can you believe it?","vi":"他竟然要我平摊两千美元，你敢相信吗？","zh":"他竟然要我平摊两千美元，你敢相信吗？","vocab":[["He wanted me to…","他竟然要我……","他竟然要我……"],["split $2,000","平摊两千美元","平摊两千美元"],["can you believe it?","你敢相信吗？","你敢相信吗？"]],"phrase":"Can you believe it? — 你敢相信吗？","grammar":"“want someone to do something” 表示想让某人做某事；wanted 是 want 的过去式。","grammarZh":"“want someone to do something” 表示想让某人做某事；wanted 是 want 的过去式。"},{"role":"SOPHIA'S FRIEND","staff":false,"en":"It was a test, Sophia.","vi":"那是一个考验，Sophia。","zh":"那是一个考验，Sophia。","vocab":[["It was","那是","那是"],["a test","一个考验；一次测试","一个考验；一次测试"],["Sophia","Sophia（人名）","Sophia（人名）"]],"phrase":"It was a test. — 那是一个考验。","grammar":"“It was…” 是 “It is…” 的一般过去时，用来描述过去的情况。","grammarZh":"“It was…” 是 “It is…” 的一般过去时，用来描述过去的情况。"},{"role":"SOPHIA'S FRIEND","staff":false,"en":"He owns the restaurant.","vi":"他就是这家餐厅的老板。","zh":"他就是这家餐厅的老板。","vocab":[["owns","拥有；是……的老板","拥有；是……的老板"],["the restaurant","这家餐厅","这家餐厅"],["He owns…","他是……的老板","他是……的老板"]],"phrase":"He owns the restaurant. — 他就是这家餐厅的老板。","grammar":"“owns” 是 own 的第三人称单数形式，表示拥有或持有某物。","grammarZh":"“owns” 是 own 的第三人称单数形式，表示拥有或持有某物。"}];
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+const UI = {"show":"👁 显示英文句子","hide":"🙈 收起","listen":"🔊 听第","line":"句","meaning":"中文释义","vocab":"逐词词汇表","vhead":"英文单词与发音","vmeaning":"中文释义","phrase":"常用表达：","grammar":"语法说明：","roles":["Sophia","服务员","朋友"],"audioError":"当前浏览器不支持语音朗读，请尝试使用最新版 Chrome 或 Safari。"};
+const MODE = "zh";
+const EN_GLOSS = {"$2,000":"两千美元","let’s split it":"我们平分","50/50":"各一半；五五分","Excuse me?":"什么？；你说什么？","You invited me":"是你邀请我的","I don’t split":"我不分摊费用","ordered":"点了；订了","champagne":"香槟","You ordered…":"是你点的……","Unbelievable":"难以置信；真不敢相信","Sir":"先生","everything":"一切；所有事情","all right":"还好；没问题","you can":"你们可以","all":"所有人；大家","go home":"回家","now":"现在","He wanted me to…":"他竟然要我……","split $2,000":"平摊两千美元","can you believe it?":"你敢相信吗？","It was":"那是","a test":"一个考验；一次测试","Sophia":"Sophia（人名）","owns":"拥有；是……的老板","the restaurant":"这家餐厅","He owns…":"他是……的老板"};
+const EN_GRAMMAR = ["“Let’s + 动词原形” 用来提出建议；“split it 50/50” 表示双方各承担一半。","“You invited me” 使用一般过去时 invited，表示邀请这件事已经发生。","“ordered” 是 order 的过去式；在餐厅里，order 可以表示点餐或点饮料。","“Unbelievable” 常用来表达惊讶、难以接受或不满。","“Is everything all right?” 是服务人员礼貌询问顾客是否一切正常的常见说法。","“can + 动词原形” 表示许可或能够做某事；“you all” 在这里指在场的所有人。","“want someone to do something” 表示想让某人做某事；wanted 是 want 的过去式。","“It was…” 是 “It is…” 的一般过去时，用来描述过去的情况。","“owns” 是 own 的第三人称单数形式，表示拥有或持有某物。"];
+const EN_SENTENCE_MEANINGS = ["两千美元，我们一人一半，五五分账吧。","什么？是你邀请我的，我可不分摊费用。","可是香槟是你点的啊。","真是难以置信。","先生，一切都还好吗？","嗯，你们现在可以回家了。","他竟然要我平摊两千美元，你敢相信吗？","那是一个考验，Sophia。","他就是这家餐厅的老板。"];
+const roleName = role => role.includes("CASHIER") ? UI.roles[2] : (role.includes("BARISTA") || role.includes("EMPLOYEE")) ? UI.roles[1] : UI.roles[0];
+
+const phraseData = [["Let’s split it 50/50.","“Let’s + 动词原形” 用来提出建议；“split it 50/50” 表示双方各承担一半。","Let’s split it 50/50."],["You invited me.","“You invited me” 使用一般过去时 invited，表示邀请这件事已经发生。","You invited me."],["You ordered the champagne.","“ordered” 是 order 的过去式；在餐厅里，order 可以表示点餐或点饮料。","You ordered the champagne."],["Unbelievable.","“Unbelievable” 常用来表达惊讶、难以接受或不满。","Unbelievable."],["Is everything all right?","“Is everything all right?” 是服务人员礼貌询问顾客是否一切正常的常见说法。","Is everything all right?"],["You can all go home now.","“can + 动词原形” 表示许可或能够做某事；“you all” 在这里指在场的所有人。","You can all go home now."],["Can you believe it?","“want someone to do something” 表示想让某人做某事；wanted 是 want 的过去式。","Can you believe it?"],["It was a test.","“It was…” 是 “It is…” 的一般过去时，用来描述过去的情况。","It was a test."],["He owns the restaurant.","“owns” 是 own 的第三人称单数形式，表示拥有或持有某物。","He owns the restaurant."]];
+const phraseTable = document.getElementById('phraseTable');
+if (phraseTable) phraseTable.innerHTML = `<tr><th>实用表达</th><th>说明</th><th>听发音</th></tr>` + phraseData.map(p=>`<tr><td>${esc(p[0])}</td><td>${esc(p[1])}</td><td><button class="audio-word" data-say="${esc(p[2])}">🔊</button></td></tr>`).join('');
+
+const TARGET_PHRASES = ["$2,000, let’s split it 50/50.","Excuse me? You invited me, I don’t split.","You ordered the champagne.","Unbelievable.","Sir, is everything all right?","Yes, you can all go home now.","He wanted me to split $2,000, can you believe it?","It was a test, Sophia.","He owns the restaurant."];
+const root=document.getElementById('dialogues');
+lessons.forEach((x,i)=>{
+ const sec=document.createElement('section');sec.className='card';
+ let rows=x.vocab.map(v=>{const meaning=MODE==='en'?(EN_GLOSS[v[0]]||'A useful word or expression in this sentence.'):(MODE==='zh'?v[2]:v[1]);return `<tr><td><div class="vocab-en"><span>${esc(v[0])}</span><button class="audio-word" data-say="${esc(v[0])}" aria-label="${esc(UI.vhead)} ${esc(v[0])}">🔊</button></div></td><td>${esc(v[1])}</td><td>${esc(v[2])}</td><td class="target-meaning">${esc(meaning)}</td></tr>`}).join('');
+ const grammar=MODE==='en'?EN_GRAMMAR[i]:(MODE==='zh'?x.grammarZh:x.grammar);
+ const sentenceMeaning=MODE==='en'?EN_SENTENCE_MEANINGS[i]:(MODE==='zh'?x.zh:x.vi);
+ const phrase=MODE==='en'?(["Ask what the customer would like to order.","Use this common phrase to order food politely.","Offer a choice of add-ons.","Clarify that you want only the items named.","Ask whether the customer wants a drink.","Order a medium iced coffee with a little oat milk.","Ask whether the order is for here or takeout.","Explain that you are somewhat rushed.","Ask for the name on the order and give timing and price.","Give the name for the order and thank the worker."][Math.min(i,9)]):(MODE==='zh'?(x.phrase.split(' / ')[1]||x.phrase):(x.phrase.split(' / ')[0]||x.phrase));
+ sec.innerHTML=`<div class="role ${x.staff?'staff':''}">${esc(roleName(x.role))}</div><div class="small-label">${MODE==='zh'?`第${i+1}句`:`${UI.line} ${i+1}`}</div><div class="hidden-english" id="sentence${i}"><p class="sentence">${esc(x.en)}</p></div><div class="controls"><button class="btn secondary" data-toggle="sentence${i}">${UI.show}</button><button class="btn primary" data-say="${esc(x.en)}">${UI.listen} ${i+1}</button></div><div class="controls recording-controls"><button type="button" class="btn record-btn" data-record-line="${i}">🎙 录制我的声音</button><button type="button" class="btn play-record-btn" data-play-line="${i}" disabled>▶ 播放我的录音</button><button type="button" class="btn download-record-btn" data-download-line="${i}" disabled>⬇ 下载录音</button><button type="button" class="btn delete-record-btn" data-delete-line="${i}" disabled>🗑 删除录音</button></div><p class="record-status" data-record-status="${i}">尚未录音。</p><div class="meaning-controls"><button class="btn meaning-toggle" data-toggle="meaning${i}" data-label-show="👁 显示中文释义" data-label-hide="🙈 收起中文释义">👁 显示中文释义</button><button type="button" class="btn meaning-audio" data-say-meaning="${esc(sentenceMeaning)}" data-meaning-lang="zh-CN" aria-label="朗读中文释义" title="朗读中文释义">🔊</button></div><div class="hidden-meaning" id="meaning${i}"><p class="target-meaning-line"><strong>${UI.meaning}:</strong> ${esc(sentenceMeaning)}</p></div><h3>${UI.vocab}</h3><table><tr><th>${UI.vhead}</th><th>中文释义</th><th>中文</th><th>${UI.vmeaning}</th></tr>${rows}</table><div class="explain"><p><strong>${UI.phrase}</strong> ${esc(TARGET_PHRASES[i])}</p><p><strong>${UI.grammar}</strong> ${esc(grammar)}</p><p>${esc(MODE==='zh'?x.grammarZh:MODE==='vi'?x.grammar:EN_GRAMMAR[i])}</p></div>`;
+ root.appendChild(sec);
+});
+const fullRoleplay = [{"role":"MAN","en":"$2,000, let’s split it 50/50.","vi":"两千美元，我们一人一半，五五分账吧。","zh":"两千美元，我们一人一半，五五分账吧。"},{"role":"SOPHIA","en":"Excuse me? You invited me, I don’t split.","vi":"什么？是你邀请我的，我可不分摊费用。","zh":"什么？是你邀请我的，我可不分摊费用。"},{"role":"MAN","en":"You ordered the champagne.","vi":"可是香槟是你点的啊。","zh":"可是香槟是你点的啊。"},{"role":"SOPHIA","en":"Unbelievable.","vi":"真是难以置信。","zh":"真是难以置信。"},{"role":"WAITER","en":"Sir, is everything all right?","vi":"先生，一切都还好吗？","zh":"先生，一切都还好吗？"},{"role":"MAN","en":"Yes, you can all go home now.","vi":"嗯，你们现在可以回家了。","zh":"嗯，你们现在可以回家了。"},{"role":"SOPHIA","en":"He wanted me to split $2,000, can you believe it?","vi":"他竟然要我平摊两千美元，你敢相信吗？","zh":"他竟然要我平摊两千美元，你敢相信吗？"},{"role":"SOPHIA'S FRIEND","en":"It was a test, Sophia.","vi":"那是一个考验，Sophia。","zh":"那是一个考验，Sophia。"},{"role":"SOPHIA'S FRIEND","en":"He owns the restaurant.","vi":"他就是这家餐厅的老板。","zh":"他就是这家餐厅的老板。"}];
+const roleplayRoot=document.getElementById('fullRoleplay');
+fullRoleplay.forEach((x,i)=>{const c=document.createElement('section');c.className='card';const meaning=MODE==='en'?EN_SENTENCE_MEANINGS[i]:(MODE==='zh'?x.zh:x.vi);const lineLabel=MODE==='zh'?`第${i+1}句`:`${UI.line} ${i+1}`;const meaningBlock=MODE==='zh'?`<div class="controls meaning-controls"><button class="btn meaning-toggle" data-toggle="fullMeaning${i}" data-label-show="👁 显示中文释义" data-label-hide="🙈 收起中文释义">👁 显示中文释义</button><button type="button" class="btn meaning-audio" data-say-meaning="${esc(meaning)}" data-meaning-lang="zh-CN" aria-label="朗读中文释义" title="朗读中文释义">🔊</button></div><div class="full-roleplay-meaning" id="fullMeaning${i}"><p class="target-meaning-line"><strong>${UI.meaning}:</strong> ${esc(meaning)}</p></div>`:`<p class="target-meaning-line"><strong>${UI.meaning}:</strong> ${esc(meaning)}</p>`;c.innerHTML=`<div class="role">${roleName(x.role)}</div><div class="small-label">${lineLabel}</div><div class="hidden-english" id="fullLine${i}"><p class="sentence">${esc(x.en)}</p></div><div class="controls"><button class="btn secondary" data-toggle="fullLine${i}">${UI.show}</button><button class="btn primary" data-say="${esc(x.en)}">${UI.listen} ${i+1}</button></div>${meaningBlock}`;roleplayRoot.appendChild(c)});
+let activeUtterance=null;
+function getVoice(){
+ const voices=window.speechSynthesis?window.speechSynthesis.getVoices():[];
+ return voices.find(v=>/^en-US/i.test(v.lang)&&/Samantha|Ava|Jenny|Aria|Google US English/i.test(v.name))
+   || voices.find(v=>/^en-US/i.test(v.lang))
+   || voices.find(v=>/^en/i.test(v.lang));
+}
+function speak(text,button){
+ if(!('speechSynthesis' in window)){alert("当前浏览器不支持语音朗读，请尝试使用最新版 Chrome 或 Safari。");return;}
+ window.speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=0.92;u.pitch=1;
+ const voice=getVoice();if(voice)u.voice=voice;
+ activeUtterance=u;
+ button.setAttribute('aria-pressed','true');
+ u.onend=()=>{button.setAttribute('aria-pressed','false');activeUtterance=null;};
+ u.onerror=()=>{button.setAttribute('aria-pressed','false');activeUtterance=null;};
+ window.speechSynthesis.speak(u);
+}
+function speakMeaning(text,button,lang){
+ if(!('speechSynthesis' in window)){alert(UI.audioError||"当前浏览器不支持语音朗读。");return;}
+ window.speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=0.9;u.pitch=1;
+ const voices=window.speechSynthesis.getVoices();
+ const voice=voices.find(v=>v.lang.toLowerCase().startsWith(lang.toLowerCase()));
+ if(voice)u.voice=voice;
+ button.setAttribute('aria-pressed','true');
+ u.onend=()=>button.setAttribute('aria-pressed','false');
+ u.onerror=()=>button.setAttribute('aria-pressed','false');
+ window.speechSynthesis.speak(u);
+}
+
+document.addEventListener('click',e=>{
+ const meaningAudio=e.target.closest('[data-say-meaning]');if(meaningAudio){speakMeaning(meaningAudio.dataset.sayMeaning,meaningAudio,meaningAudio.dataset.meaningLang);return}
+ const t=e.target.closest('[data-toggle]');
+ if(t){const el=document.getElementById(t.dataset.toggle);if(!el)return;el.classList.toggle('show');t.textContent=el.classList.contains('show')?(t.dataset.labelHide||"🙈 收起"):(t.dataset.labelShow||"👁 显示英文句子");return;}
+ const b=e.target.closest('[data-say]');if(b)speak(b.dataset.say,b);
+});
+if('speechSynthesis' in window) window.speechSynthesis.getVoices();
+
+/* Personal voice recording feature */
+// Personal voice recordings: one latest recording per sentence, shared by all Lesson 2 language pages on this browser.
+const VOICE_REC_LABELS = {"record": "🎙 录制我的声音", "stop": "⏹ 停止录音", "again": "🔁 重新录音", "play": "▶ 播放我的录音", "download": "⬇ 下载 M4A", "delete": "🗑 删除录音", "empty": "尚未录音。", "saved": "已保存最新录音。", "deleted": "录音已删除。", "saving": "正在保存录音…", "recording": "正在录音…", "permission": "请允许浏览器使用麦克风进行录音。", "unsupported": "此浏览器不支持录音功能。", "confirmDelete": "确定删除这段录音吗？", "m4aUnsupported": "这段录音不是 M4A 格式。请使用 iPhone 上的 Safari 重新录音，以生成 M4A 文件。"};
+const VOICE_REC_DB = 'EnglishPracticeLesson2VoiceRecordings';
+const VOICE_REC_STORE = 'sentence-recordings';
+let voiceRecDbPromise = null;
+let activeVoiceRecorder = null;
+let activeVoiceStream = null;
+let activeVoiceLine = null;
+let activeVoiceChunks = [];
+
+function openVoiceRecDb(){
+  if(voiceRecDbPromise) return voiceRecDbPromise;
+  voiceRecDbPromise = new Promise((resolve,reject)=>{
+    const request = indexedDB.open(VOICE_REC_DB,1);
+    request.onupgradeneeded = () => {
+      const db = request.result;
+      if(!db.objectStoreNames.contains(VOICE_REC_STORE)) db.createObjectStore(VOICE_REC_STORE);
+    };
+    request.onsuccess = () => resolve(request.result);
+    request.onerror = () => reject(request.error);
+  });
+  return voiceRecDbPromise;
+}
+async function getVoiceRecording(key){
+  const db = await openVoiceRecDb();
+  return new Promise((resolve,reject)=>{
+    const request = db.transaction(VOICE_REC_STORE,'readonly').objectStore(VOICE_REC_STORE).get(key);
+    request.onsuccess = ()=>resolve(request.result || null);
+    request.onerror = ()=>reject(request.error);
+  });
+}
+async function saveVoiceRecording(key,blob){
+  const db = await openVoiceRecDb();
+  return new Promise((resolve,reject)=>{
+    const tx = db.transaction(VOICE_REC_STORE,'readwrite');
+    tx.objectStore(VOICE_REC_STORE).put(blob,key);
+    tx.oncomplete = ()=>resolve();
+    tx.onerror = ()=>reject(tx.error);
+    tx.onabort = ()=>reject(tx.error);
+  });
+}
+function voiceRecStatus(line,message){
+  const el=document.querySelector(`[data-record-status="${line}"]`);
+  if(el) el.textContent=message;
+}
+async function refreshVoiceRecLine(line){
+  const play=document.querySelector(`[data-play-line="${line}"]`);
+  if(!play) return;
+  try{
+    const blob=await getVoiceRecording('line-'+line);
+    play.disabled=!blob;
+    voiceRecStatus(line,blob?VOICE_REC_LABELS.saved:VOICE_REC_LABELS.empty);
+    const rec=document.querySelector(`[data-record-line="${line}"]`);
+    if(rec) rec.textContent=blob?VOICE_REC_LABELS.again:VOICE_REC_LABELS.record;
+    const del=document.querySelector(`[data-delete-line="${line}"]`);
+    if(del) del.disabled=!blob;
+    const download=document.querySelector(`[data-download-line="${line}"]`);
+    if(download) download.disabled=!blob;
+  }catch(err){
+    voiceRecStatus(line,VOICE_REC_LABELS.unsupported);
+  }
+}
+async function startVoiceRecording(line,button){
+  if(!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder){
+    voiceRecStatus(line,VOICE_REC_LABELS.unsupported); return;
+  }
+  try{
+    const stream=await navigator.mediaDevices.getUserMedia({audio:true});
+    activeVoiceStream=stream; activeVoiceLine=line; activeVoiceChunks=[];
+    const options={};
+    if(MediaRecorder.isTypeSupported('audio/mp4')) options.mimeType='audio/mp4';
+    else if(MediaRecorder.isTypeSupported('audio/webm;codecs=opus')) options.mimeType='audio/webm;codecs=opus';
+    activeVoiceRecorder=new MediaRecorder(stream,options);
+    activeVoiceRecorder.ondataavailable=e=>{if(e.data && e.data.size) activeVoiceChunks.push(e.data);};
+    activeVoiceRecorder.onstop=async()=>{
+      const type=activeVoiceRecorder?.mimeType || activeVoiceChunks[0]?.type || 'audio/webm';
+      const blob=new Blob(activeVoiceChunks,{type});
+      try{
+        if(blob.size) await saveVoiceRecording('line-'+line,blob);
+        voiceRecStatus(line,VOICE_REC_LABELS.saved);
+        const play=document.querySelector(`[data-play-line="${line}"]`);
+        if(play) play.disabled=!blob.size;
+        const rec=document.querySelector(`[data-record-line="${line}"]`);
+        if(rec) rec.textContent=VOICE_REC_LABELS.again;
+        const del=document.querySelector(`[data-delete-line="${line}"]`);
+        if(del) del.disabled=false;
+        const download=document.querySelector(`[data-download-line="${line}"]`);
+        if(download) download.disabled=false;
+      }catch(err){
+        voiceRecStatus(line,'Could not save recording. Please try again.');
+      }
+      stream.getTracks().forEach(track=>track.stop());
+      if(String(activeVoiceLine)===String(line)){activeVoiceRecorder=null;activeVoiceStream=null;activeVoiceLine=null;}
+    };
+    activeVoiceRecorder.start();
+    button.textContent=VOICE_REC_LABELS.stop;
+    voiceRecStatus(line,VOICE_REC_LABELS.recording);
+  }catch(err){
+    let message=VOICE_REC_LABELS.permission;
+    if(!window.isSecureContext) message='Microphone access requires a secure HTTPS page (or localhost).';
+    else if(err && err.name==='NotAllowedError') message=VOICE_REC_LABELS.permission;
+    else if(err && err.name==='NotFoundError') message='No microphone was found on this device.';
+    else if(err && err.name==='NotReadableError') message='The microphone is being used by another app.';
+    voiceRecStatus(line,message);
+    const rec=document.querySelector(`[data-record-line="${line}"]`);
+    if(rec) rec.textContent=VOICE_REC_LABELS.record;
+    if(activeVoiceStream) activeVoiceStream.getTracks().forEach(track=>track.stop());
+    activeVoiceRecorder=null;activeVoiceStream=null;activeVoiceLine=null;
+  }
+}
+function stopVoiceRecording(){
+  if(activeVoiceRecorder && activeVoiceRecorder.state!=='inactive'){
+    const line=activeVoiceLine;
+    const button=document.querySelector(`[data-record-line="${line}"]`);
+    if(button) button.textContent=VOICE_REC_LABELS.again;
+    voiceRecStatus(line,VOICE_REC_LABELS.saving);
+    activeVoiceRecorder.stop();
+  }
+}
+let activeVoicePlayback=null;
+let voicePlaybackRequest=0;
+
+function stopVoicePlayback(){
+  voicePlaybackRequest++;
+  if(!activeVoicePlayback)return;
+  const playback=activeVoicePlayback;
+  activeVoicePlayback=null;
+  playback.audio.pause();
+  playback.audio.currentTime=0;
+  playback.button.textContent='▶ 播放我的录音';
+  playback.audio.onended=null;
+  playback.audio.onerror=null;
+  URL.revokeObjectURL(playback.url);
+}
+
+async function playVoiceRecording(line,button){
+  // Clicking the currently playing recording stops it and restores the original icon.
+  if(activeVoicePlayback && String(activeVoicePlayback.line)===String(line)){
+    stopVoicePlayback();
+    return;
+  }
+  // Only one personal recording plays at a time.
+  stopVoicePlayback();
+  const requestId=++voicePlaybackRequest;
+  try{
+    const blob=await getVoiceRecording('line-'+line);
+    if(requestId!==voicePlaybackRequest)return;
+    if(!blob){voiceRecStatus(line,VOICE_REC_LABELS.empty);return;}
+    const url=URL.createObjectURL(blob);
+    const audio=new Audio(url);
+    activeVoicePlayback={line:String(line),audio,url,button};
+    button.textContent='Ⅱ 正在播放';
+    const finish=()=>{
+      if(activeVoicePlayback && activeVoicePlayback.audio===audio){
+        activeVoicePlayback=null;
+        button.textContent='▶ 播放我的录音';
+      }
+      URL.revokeObjectURL(url);
+    };
+    audio.onended=finish;
+    audio.onerror=()=>{
+      finish();
+      voiceRecStatus(line,'Unable to play this recording. Please try again.');
+    };
+    await audio.play();
+  }catch(err){
+    if(requestId===voicePlaybackRequest){
+      if(activeVoicePlayback && String(activeVoicePlayback.line)===String(line))stopVoicePlayback();
+      voiceRecStatus(line,'Unable to play this recording. Please try again.');
+    }
+  }
+}
+async function downloadVoiceRecording(line){
+  try{
+    const blob=await getVoiceRecording('line-'+line);
+    if(!blob){voiceRecStatus(line,VOICE_REC_LABELS.empty);return;}
+    const mime=(blob.type||'').toLowerCase();
+    if(!mime.includes('mp4') && !mime.includes('m4a')){
+      voiceRecStatus(line,VOICE_REC_LABELS.m4aUnsupported);return;
+    }
+    const url=URL.createObjectURL(blob);
+    const a=document.createElement('a');
+    a.href=url;a.download=`lesson2-sentence-${Number(line)+1}-recording.m4a`;
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1500);
+  }catch(err){voiceRecStatus(line,'Unable to download this recording. Please try again.');}
+}
+async function deleteVoiceRecording(line){
+  if(activeVoicePlayback && String(activeVoicePlayback.line)===String(line))stopVoicePlayback();
+  if(!window.confirm(VOICE_REC_LABELS.confirmDelete)) return;
+  try{
+    const db=await openVoiceRecDb();
+    await new Promise((resolve,reject)=>{
+      const tx=db.transaction(VOICE_REC_STORE,'readwrite');
+      tx.objectStore(VOICE_REC_STORE).delete('line-'+line);
+      tx.oncomplete=resolve; tx.onerror=()=>reject(tx.error); tx.onabort=()=>reject(tx.error);
+    });
+    const play=document.querySelector(`[data-play-line="${line}"]`);
+    if(play) play.disabled=true;
+    const rec=document.querySelector(`[data-record-line="${line}"]`);
+    if(rec) rec.textContent=VOICE_REC_LABELS.record;
+    const del=document.querySelector(`[data-delete-line="${line}"]`);
+    if(del) del.disabled=true;
+    const download=document.querySelector(`[data-download-line="${line}"]`);
+    if(download) download.disabled=true;
+    voiceRecStatus(line,VOICE_REC_LABELS.deleted);
+  }catch(err){voiceRecStatus(line,'Could not delete this recording. Please try again.');}
+}
+document.addEventListener('click',async e=>{
+  const recordButton=e.target.closest('[data-record-line]');
+  if(recordButton){
+    const line=recordButton.dataset.recordLine;
+    if(activeVoiceRecorder && activeVoiceRecorder.state==='recording'){
+      if(String(activeVoiceLine)===String(line)) stopVoiceRecording();
+      else voiceRecStatus(line,'Please stop the current recording first.');
+      return;
+    }
+    await startVoiceRecording(line,recordButton);
+    return;
+  }
+  const downloadButton=e.target.closest('[data-download-line]');
+  if(downloadButton && !downloadButton.disabled){await downloadVoiceRecording(downloadButton.dataset.downloadLine);return;}
+  const deleteButton=e.target.closest('[data-delete-line]');
+  if(deleteButton && !deleteButton.disabled){await deleteVoiceRecording(deleteButton.dataset.deleteLine);return;}
+  const playButton=e.target.closest('[data-play-line]');
+  if(playButton && !playButton.disabled) await playVoiceRecording(playButton.dataset.playLine,playButton);
+});
+document.querySelectorAll('[data-record-line]').forEach(button=>refreshVoiceRecLine(button.dataset.recordLine));
+</script>
+</body>
+</html>
